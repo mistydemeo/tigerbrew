@@ -337,8 +337,8 @@ module Stdenv
     append flags, xarch unless xarch.empty?
     append flags, map.fetch(effective_arch, default)
 
-    # Works around a buggy system header on Tiger
-    append flags, "-faltivec" if MacOS.version == :tiger && Hardware::CPU.ppc?
+    # Works around a buggy system header on Tiger which apple-gcc42 struggles with
+    append flags, "-faltivec" if MacOS.version == :tiger && Hardware::CPU.ppc? && compiler == :gcc && MacOS.gcc_42_build_version
 
     # not really a 'CPU' cflag, but is only used with clang
     remove flags, '-Qunused-arguments'
