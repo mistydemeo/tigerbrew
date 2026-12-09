@@ -1,8 +1,8 @@
 class Rsync < Formula
   desc "Utility that provides fast incremental file transfer"
   homepage "https://rsync.samba.org/"
-  url "https://download.samba.org/pub/rsync/rsync-3.4.1.tar.gz"
-  mirror "https://www.mirrorservice.org/sites/rsync.samba.org/rsync-3.4.1.tar.gz"
+  url "https://download.samba.org/pub/rsync/src/rsync-3.4.1.tar.gz"
+  mirror "https://www.mirrorservice.org/sites/rsync.samba.org/src/rsync-3.4.1.tar.gz"
   sha256 "2924bcb3a1ed8b551fc101f740b9f0fe0a202b115027647cf69850d65fd88c52"
   license "GPL-3.0-or-later"
 
@@ -19,7 +19,7 @@ class Rsync < Formula
   # This patch provides --fileflags, which preserves the st_flags stat() field.
   patch do
     url "https://download.samba.org/pub/rsync/src/rsync-patches-3.4.1.tar.gz"
-    mirror "https://www.mirrorservice.org/sites/rsync.samba.org/rsync-patches-3.4.1.tar.gz"
+    mirror "https://www.mirrorservice.org/sites/rsync.samba.org/src/rsync-patches-3.4.1.tar.gz"
     sha256 "f56566e74cfa0f68337f7957d8681929f9ac4c55d3fb92aec0d743db590c9a88"
     apply "patches/fileflags.diff"
   end
