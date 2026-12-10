@@ -21,7 +21,7 @@ class Exiftool < Formula
   def install
     # Use current Perl, while legacy versions are supported,
     # they'll lack necessary modules.
-    inreplace "exiftool", "/usr/bin/env perl", "#{Formula["perl"].bin}/perl"
+    inreplace "exiftool", "/usr/bin/env perl", "#{Formula["perl"].opt_bin}/perl"
     # replace the hard-coded path to the lib directory
     inreplace "exiftool", "$exeDir/lib", "#{libexec}/lib"
     perl_lib = libexec/"lib/perl5"
