@@ -1,7 +1,7 @@
 class Git < Formula
   desc "Distributed revision control system"
   homepage "https://git-scm.com"
-  url "https://mirrors.edge.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz"
+  url "https://www.kernel.org/pub/software/scm/git/git-2.56.1.tar.xz"
   sha256 "f0b0bf89264b9bd2e1c640363e7529643989da76281600473c50745cd34a607f"
   license "GPL-2.0-only"
   head "https://github.com/git/git.git", :shallow => false
@@ -10,12 +10,12 @@ class Git < Formula
   end
 
   resource "html" do
-    url "https://mirrors.edge.kernel.org/pub/software/scm/git/git-htmldocs-2.56.1.tar.xz"
+    url "https://www.kernel.org/pub/software/scm/git/git-htmldocs-2.56.1.tar.xz"
     sha256 "e4ef5070b48658d72a301a69c72c7a227e6444258663ee8f93ddfa5ae9d6ff02"
   end
 
   resource "man" do
-    url "https://mirrors.edge.kernel.org/pub/software/scm/git/git-manpages-2.56.1.tar.xz"
+    url "https://www.kernel.org/pub/software/scm/git/git-manpages-2.56.1.tar.xz"
     sha256 "6ea093f15745a9ac85fe1b1d4fe488413d54e68d0fcb10bab62f047f362cf6de"
   end
 
