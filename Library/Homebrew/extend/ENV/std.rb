@@ -338,7 +338,8 @@ module Stdenv
     append flags, map.fetch(effective_arch, default)
 
     # Works around a buggy system header on Tiger which apple-gcc42 struggles with
-    append flags, "-faltivec" if MacOS.version == :tiger && Hardware::CPU.ppc? && compiler == :gcc && MacOS.gcc_42_build_version
+    # GCC 4.0 is included to mitigate against software which tries to workaround internally.
+    append flags, "-faltivec" if MacOS.version == :tiger && Hardware::CPU.ppc? && (compiler == :gcc && MacOS.gcc_42_build_version || compiler == :gcc_4_0)
 
     # not really a 'CPU' cflag, but is only used with clang
     remove flags, '-Qunused-arguments'
