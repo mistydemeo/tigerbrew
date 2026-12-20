@@ -1,8 +1,8 @@
 class Imagemagick < Formula
   desc "Tools and libraries to manipulate images in many formats"
   homepage "https://www.imagemagick.org/"
-  url "https://www.imagemagick.org/download/releases/ImageMagick-6.9.6-8.tar.xz"
-  mirror "https://sourceforge.net/projects/imagemagick/files/old-sources/6.x/6.9/ImageMagick-6.9.6-8.tar.xz"
+  url "https://download.imagemagick.org/archive/releases/ImageMagick-6.9.6-8.tar.xz"
+  mirror "https://web.archive.org/web/20200105053915/https://www.imagemagick.org/download/releases/ImageMagick-6.9.6-8.tar.xz"
   sha256 "39bb2b18183454bd5e0ec6b975e648d08064e44f3ac1b945c9005706e9af3f5d"
   head "http://git.imagemagick.org/repos/ImageMagick.git"
 
