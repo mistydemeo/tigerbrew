@@ -249,10 +249,8 @@ module Stdenv
     append "LDFLAGS", "-L#{MacOS::X11.lib}"
     append_path "CMAKE_PREFIX_PATH", MacOS::X11.prefix.to_s
     append_path "CMAKE_INCLUDE_PATH", MacOS::X11.include.to_s
-    append_path "CMAKE_INCLUDE_PATH", "#{MacOS::X11.include}/freetype2"
 
     append "CPPFLAGS", "-I#{MacOS::X11.include}"
-    append "CPPFLAGS", "-I#{MacOS::X11.include}/freetype2"
 
     append_path "ACLOCAL_PATH", "#{MacOS::X11.share}/aclocal"
 
