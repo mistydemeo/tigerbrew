@@ -1,13 +1,12 @@
 class Freetype < Formula
   desc "Software library to render fonts"
-  homepage "http://www.freetype.org"
-  url "https://download.savannah.gnu.org/releases/freetype/freetype-2.13.2.tar.xz"
-  mirror "https://download-mirror.savannah.gnu.org/releases/freetype/freetype-2.13.2.tar.xz"
-  sha256 "12991c4e55c506dd7f9b765933e62fd2be2e06d421505d7950a132e4f1bb484d"
+  homepage "https://www.freetype.org"
+  url "https://download-mirror.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz"
+  mirror "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz"
+  sha256 "93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5"
 
   bottle do
     cellar :any
-    sha256 "bf749720281bd1928c0d122fb4160545fbb671ac7cdc0902afe29b23a849b933" => :tiger_altivec
   end
 
   keg_only :provided_pre_mountain_lion
